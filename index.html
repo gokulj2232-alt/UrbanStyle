@@ -40,209 +40,214 @@
         </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
+    <!-- Main Content -->
+    <main>
 
-        <div class="hero-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
 
-            <p>NEW COLLECTION 2026</p>
+            <div class="hero-content">
 
-            <h1>Affordable Fashion for Men and Women in India</h1>
+                <p>NEW COLLECTION 2026</p>
 
-            <p>
-                Shop affordable men's and women's clothing online in India.
-                Explore trendy T-shirts, casual shirts, jeans, dresses and
-                stylish footwear at UrbanStyle.
-            </p>
+                <h1>Affordable Fashion for Men and Women in India</h1>
 
-            <a href="#products" class="shop-btn"
-                onclick="filterProducts('all')">Shop Now</a>
+                <p>
+                    Shop affordable men's and women's clothing online in India.
+                    Explore trendy T-shirts, casual shirts, jeans, dresses and
+                    stylish footwear at UrbanStyle.
+                </p>
 
-        </div>
+                <a href="#products" class="shop-btn"
+                    onclick="filterProducts('all')">Shop Now</a>
 
-    </section>
-
-    <!-- Categories -->
-    <section class="categories" id="categories">
-
-        <h2>Shop By Category</h2>
-
-        <div class="category-container">
-
-            <div class="category-card"
-                onclick="filterProducts('men'); document.getElementById('products').scrollIntoView();">
-                <h3>Men's Fashion</h3>
-                <p>Shop men's T-shirts, casual shirts and jeans at affordable prices.</p>
             </div>
 
-            <div class="category-card"
-                onclick="filterProducts('women'); document.getElementById('products').scrollIntoView();">
-                <h3>Women's Fashion</h3>
-                <p>Shop women's tops, dresses and jeans at affordable prices.</p>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories" id="categories">
+
+            <h2>Shop By Category</h2>
+
+            <div class="category-container">
+
+                <div class="category-card"
+                    onclick="filterProducts('men'); document.getElementById('products').scrollIntoView();">
+                    <h3>Men's Fashion</h3>
+                    <p>Shop men's T-shirts, casual shirts and jeans at affordable prices.</p>
+                </div>
+
+                <div class="category-card"
+                    onclick="filterProducts('women'); document.getElementById('products').scrollIntoView();">
+                    <h3>Women's Fashion</h3>
+                    <p>Shop women's tops, dresses and jeans at affordable prices.</p>
+                </div>
+
+                <div class="category-card"
+                    onclick="filterProducts('footwear'); document.getElementById('products').scrollIntoView();">
+                    <h3>Footwear</h3>
+                    <p>Discover casual sneakers, shoes and stylish sandals at affordable prices.</p>
+                </div>
+
+                <div class="category-card"
+                    onclick="filterProducts('accessories'); document.getElementById('products').scrollIntoView();">
+                    <h3>Accessories</h3>
+                    <p>Explore stylish backpacks, fashion watches and affordable sunglasses.</p>
+                </div>
+
             </div>
 
-            <div class="category-card"
-                onclick="filterProducts('footwear'); document.getElementById('products').scrollIntoView();">
-                <h3>Footwear</h3>
-                <p>Discover casual sneakers, shoes and stylish sandals at affordable prices.</p>
+        </section>
+
+        <!-- Products -->
+        <section class="products" id="products">
+
+            <h2>Shop Men's and Women's Fashion Online</h2>
+
+            <!-- Product Search -->
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for products..."
+                onkeyup="searchProducts()"
+                aria-label="Search products">
+
+            <!-- Category Filters -->
+            <div class="filter-buttons">
+
+                <button onclick="filterProducts('all')">All</button>
+                <button onclick="filterProducts('men')">Men</button>
+                <button onclick="filterProducts('women')">Women</button>
+                <button onclick="filterProducts('footwear')">Footwear</button>
+                <button onclick="filterProducts('accessories')">Accessories</button>
+
             </div>
 
-            <div class="category-card"
-                onclick="filterProducts('accessories'); document.getElementById('products').scrollIntoView();">
-                <h3>Accessories</h3>
-                <p>Explore stylish backpacks, fashion watches and affordable sunglasses.</p>
+            <div class="product-container">
+
+                <!-- Men's Clothing -->
+
+                <div class="product-card" data-name="Men T-Shirt" data-category="men">
+                    <img src="images/men-tshirt.jpg" alt="Men's cotton T-shirt online at UrbanStyle India" loading="lazy">
+                    <h3>Men's T-Shirt</h3>
+                    <p>Comfortable and affordable men's cotton T-shirt.</p>
+                    <p>₹499</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-name="Men Shirt" data-category="men">
+                    <img src="images/men-shirt.jpg" alt="Men's casual shirt online at UrbanStyle India" loading="lazy">
+                    <h3>Men's Shirt</h3>
+                    <p>Stylish men's casual shirt for everyday wear.</p>
+                    <p>₹799</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-name="Men Jeans" data-category="men">
+                    <img src="images/men-jeans.jpg" alt="Men's denim jeans online at UrbanStyle India" loading="lazy">
+                    <h3>Men's Jeans</h3>
+                    <p>Comfortable men's denim jeans for everyday style.</p>
+                    <p>₹999</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+
+                <!-- Women's Clothing -->
+
+                <div class="product-card" data-name="Women Top" data-category="women">
+                    <img src="images/women-top.jpg" alt="Women's fashion tops online at UrbanStyle India" loading="lazy">
+                    <h3>Women's Top</h3>
+                    <p>Trendy women's tops for casual and everyday wear.</p>
+                    <p>₹699</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-name="Women Dress" data-category="women">
+                    <img src="images/women-dress.jpg" alt="Women's casual dresses online at UrbanStyle India" loading="lazy">
+                    <h3>Women's Dress</h3>
+                    <p>Elegant and affordable women's dresses for every occasion.</p>
+                    <p>₹1,199</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-name="Women Jeans" data-category="women">
+                    <img src="images/women-jeans.jpg" alt="Women's denim jeans online at UrbanStyle India" loading="lazy">
+                    <h3>Women's Jeans</h3>
+                    <p>Stylish women's denim jeans for a comfortable everyday look.</p>
+                    <p>₹999</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+
+                <!-- Footwear -->
+
+                <div class="product-card" data-name="Sneakers" data-category="footwear">
+                    <img src="images/sneakers.jpg" alt="Casual sneakers online at UrbanStyle India" loading="lazy">
+                    <h3>Casual Sneakers</h3>
+                    <p>Trendy casual sneakers for everyday comfort and style.</p>
+                    <p>₹999</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-name="Casual Shoes" data-category="footwear">
+                    <img src="images/casual-shoes.jpg" alt="Casual shoes online at UrbanStyle India" loading="lazy">
+                    <h3>Casual Shoes</h3>
+                    <p>Comfortable casual shoes for daily wear and outings.</p>
+                    <p>₹1,499</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-name="Sandals" data-category="footwear">
+                    <img src="images/sandals.jpg" alt="Women's fashion sandals online at UrbanStyle India" loading="lazy">
+                    <h3>Sandals</h3>
+                    <p>Stylish and comfortable sandals for everyday use.</p>
+                    <p>₹799</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+
+                <!-- Accessories -->
+
+                <div class="product-card" data-name="Backpack" data-category="accessories">
+                    <img src="images/backpack.jpg" alt="Fashion backpack online at UrbanStyle India" loading="lazy">
+                    <h3>Backpack</h3>
+                    <p>Practical and stylish backpack for everyday essentials.</p>
+                    <p>₹799</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-name="Watch" data-category="accessories">
+                    <img src="images/watch.jpg" alt="Fashion watches online at UrbanStyle India" loading="lazy">
+                    <h3>Fashion Watch</h3>
+                    <p>Modern fashion watch to complement your everyday style.</p>
+                    <p>₹999</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+
+                <div class="product-card" data-name="Sunglasses" data-category="accessories">
+                    <img src="images/sunglasses.jpg" alt="Affordable sunglasses online in India at UrbanStyle" loading="lazy">
+                    <h3>Sunglasses</h3>
+                    <p>Affordable and stylish sunglasses for everyday fashion.</p>
+                    <p>₹399</p>
+                    <button onclick="addToCart()">Add to Cart</button>
+                </div>
+
             </div>
 
-        </div>
+        </section>
 
-    </section>
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
 
-    <!-- Products -->
-    <section class="products" id="products">
+            <h2>Contact Us</h2>
 
-        <h2>Shop Men's and Women's Fashion Online</h2>
+            <p>Have questions about UrbanStyle? Get in touch with us.</p>
 
-        <!-- Product Search -->
-        <input
-            type="text"
-            id="searchInput"
-            placeholder="Search for products..."
-            onkeyup="searchProducts()"
-            aria-label="Search products">
+            <p>Phone: +91 00000 00000</p>
 
-        <!-- Category Filters -->
-        <div class="filter-buttons">
+            <p>Email: contact@urbanstyle.example</p>
 
-            <button onclick="filterProducts('all')">All</button>
-            <button onclick="filterProducts('men')">Men</button>
-            <button onclick="filterProducts('women')">Women</button>
-            <button onclick="filterProducts('footwear')">Footwear</button>
-            <button onclick="filterProducts('accessories')">Accessories</button>
+        </section>
 
-        </div>
-
-        <div class="product-container">
-
-            <!-- Men's Clothing -->
-
-            <div class="product-card" data-name="Men T-Shirt" data-category="men">
-                <img src="images/men-tshirt.jpg" alt="Men's cotton T-shirt online at UrbanStyle India" loading="lazy">
-                <h3>Men's T-Shirt</h3>
-                <p>Comfortable and affordable men's cotton T-shirt.</p>
-                <p>₹499</p>
-                <button onclick="addToCart()">Add to Cart</button>
-            </div>
-
-            <div class="product-card" data-name="Men Shirt" data-category="men">
-                <img src="images/men-shirt.jpg" alt="Men's casual shirt online at UrbanStyle India" loading="lazy">
-                <h3>Men's Shirt</h3>
-                <p>Stylish men's casual shirt for everyday wear.</p>
-                <p>₹799</p>
-                <button onclick="addToCart()">Add to Cart</button>
-            </div>
-
-            <div class="product-card" data-name="Men Jeans" data-category="men">
-                <img src="images/men-jeans.jpg" alt="Men's denim jeans online at UrbanStyle India" loading="lazy">
-                <h3>Men's Jeans</h3>
-                <p>Comfortable men's denim jeans for everyday style.</p>
-                <p>₹999</p>
-                <button onclick="addToCart()">Add to Cart</button>
-            </div>
-
-            <!-- Women's Clothing -->
-
-            <div class="product-card" data-name="Women Top" data-category="women">
-                <img src="images/women-top.jpg" alt="Women's fashion tops online at UrbanStyle India" loading="lazy">
-                <h3>Women's Top</h3>
-                <p>Trendy women's tops for casual and everyday wear.</p>
-                <p>₹699</p>
-                <button onclick="addToCart()">Add to Cart</button>
-            </div>
-
-            <div class="product-card" data-name="Women Dress" data-category="women">
-                <img src="images/women-dress.jpg" alt="Women's casual dresses online at UrbanStyle India" loading="lazy">
-                <h3>Women's Dress</h3>
-                <p>Elegant and affordable women's dresses for every occasion.</p>
-                <p>₹1,199</p>
-                <button onclick="addToCart()">Add to Cart</button>
-            </div>
-
-            <div class="product-card" data-name="Women Jeans" data-category="women">
-                <img src="images/women-jeans.jpg" alt="Women's denim jeans online at UrbanStyle India" loading="lazy">
-                <h3>Women's Jeans</h3>
-                <p>Stylish women's denim jeans for a comfortable everyday look.</p>
-                <p>₹999</p>
-                <button onclick="addToCart()">Add to Cart</button>
-            </div>
-
-            <!-- Footwear -->
-
-            <div class="product-card" data-name="Sneakers" data-category="footwear">
-                <img src="images/sneakers.jpg" alt="Casual sneakers online at UrbanStyle India" loading="lazy">
-                <h3>Casual Sneakers</h3>
-                <p>Trendy casual sneakers for everyday comfort and style.</p>
-                <p>₹999</p>
-                <button onclick="addToCart()">Add to Cart</button>
-            </div>
-
-            <div class="product-card" data-name="Casual Shoes" data-category="footwear">
-                <img src="images/casual-shoes.jpg" alt="Casual shoes online at UrbanStyle India" loading="lazy">
-                <h3>Casual Shoes</h3>
-                <p>Comfortable casual shoes for daily wear and outings.</p>
-                <p>₹1,499</p>
-                <button onclick="addToCart()">Add to Cart</button>
-            </div>
-
-            <div class="product-card" data-name="Sandals" data-category="footwear">
-                <img src="images/sandals.jpg" alt="Women's fashion sandals online at UrbanStyle India" loading="lazy">
-                <h3>Sandals</h3>
-                <p>Stylish and comfortable sandals for everyday use.</p>
-                <p>₹799</p>
-                <button onclick="addToCart()">Add to Cart</button>
-            </div>
-
-            <!-- Accessories -->
-
-            <div class="product-card" data-name="Backpack" data-category="accessories">
-                <img src="images/backpack.jpg" alt="Fashion backpack online at UrbanStyle India" loading="lazy">
-                <h3>Backpack</h3>
-                <p>Practical and stylish backpack for everyday essentials.</p>
-                <p>₹799</p>
-                <button onclick="addToCart()">Add to Cart</button>
-            </div>
-
-            <div class="product-card" data-name="Watch" data-category="accessories">
-                <img src="images/watch.jpg" alt="Fashion watches online at UrbanStyle India" loading="lazy">
-                <h3>Fashion Watch</h3>
-                <p>Modern fashion watch to complement your everyday style.</p>
-                <p>₹999</p>
-                <button onclick="addToCart()">Add to Cart</button>
-            </div>
-
-            <div class="product-card" data-name="Sunglasses" data-category="accessories">
-                <img src="images/sunglasses.jpg" alt="Affordable sunglasses online in India at UrbanStyle" loading="lazy">
-                <h3>Sunglasses</h3>
-                <p>Affordable and stylish sunglasses for everyday fashion.</p>
-                <p>₹399</p>
-                <button onclick="addToCart()">Add to Cart</button>
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-
-        <h2>Contact Us</h2>
-
-        <p>Have questions about UrbanStyle? Get in touch with us.</p>
-
-        <p>Phone: +91 00000 00000 </p>
-
-        <p>Email: contact@urbanstyle.example </p>
-
-    </section>
+    </main>
 
     <!-- Footer -->
     <footer>
